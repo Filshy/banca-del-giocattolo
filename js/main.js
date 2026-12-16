@@ -359,10 +359,11 @@
       return () => { projects.classList.remove('is-hscroll'); gsap.set(track, { clearProps: 'x' }); };
     });
     mm.add('(max-width: 860px)', () => {
-      gsap.from('.proj-card', {
-        y: 60, autoAlpha: 0, duration: 0.8, stagger: 0.1, ease: 'power3.out',
-        scrollTrigger: { trigger: track, start: 'top 85%' }
-      });
+      // Su mobile si anima la track intera: spostare le card dentro il
+      // contenitore scrollabile creava overflow verticale (card trascinabili in su/giù).
+      const tl = gsap.timeline({ scrollTrigger: { trigger: track, start: 'top 85%' } });
+      tl.from(track, { y: 60, duration: 0.8, ease: 'power3.out' })
+        .from('.proj-card', { autoAlpha: 0, duration: 0.6, stagger: 0.08, ease: 'power2.out' }, 0);
     });
     gsap.from('.projects-head > *', {
       y: 40, autoAlpha: 0, duration: 0.8, stagger: 0.1, ease: 'power3.out',
