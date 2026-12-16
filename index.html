@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="it" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>La Banca del Giocattolo — Chi versa gioia… preleva amore</title>
+  <meta name="description" content="Dal 2005 la Banca del Giocattolo di Biella raccoglie i giocattoli donati dai bambini e li porta a scuole, ospedali, case famiglia e bambini in difficoltà, in Italia e nel mondo. Raccolta dal 1° all'8 dicembre." />
+  <meta name="theme-color" content="#FFF7EC" />
+  <meta property="og:title" content="La Banca del Giocattolo — Biella" />
+  <meta property="og:description" content="Chi versa gioia… preleva amore. Dal 2005 oltre 120.000 giocattoli raccolti per i bambini." />
+  <meta property="og:image" content="assets/img/bdg/2018-volontari.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 4 92 40H8z' fill='%23FFD21F'/%3E%3Crect x='6' y='44' width='42' height='42' rx='6' fill='%23E8392E'/%3E%3Crect x='52' y='44' width='42' height='42' rx='6' fill='%232B86D9'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fredoka:wght@500;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== Sprite SVG dei giocattoli ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="t-teddy" viewBox="0 0 100 100">
+        <circle cx="24" cy="24" r="14" fill="currentColor"/><circle cx="76" cy="24" r="14" fill="currentColor"/>
+        <circle cx="24" cy="24" r="7" fill="#FFE1C2"/><circle cx="76" cy="24" r="7" fill="#FFE1C2"/>
+        <circle cx="50" cy="54" r="36" fill="currentColor"/>
+        <ellipse cx="50" cy="66" rx="16" ry="12" fill="#FFE1C2"/>
+        <circle cx="37" cy="47" r="4.5" fill="#1D2A4D"/><circle cx="63" cy="47" r="4.5" fill="#1D2A4D"/>
+        <ellipse cx="50" cy="60" rx="6" ry="4" fill="#1D2A4D"/>
+        <path d="M43 70q7 6 14 0" stroke="#1D2A4D" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+        <circle cx="29" cy="58" r="5" fill="#FF8FA3" opacity=".6"/><circle cx="71" cy="58" r="5" fill="#FF8FA3" opacity=".6"/>
+      </symbol>
+      <symbol id="t-balloon" viewBox="0 0 100 100">
+        <ellipse cx="50" cy="38" rx="27" ry="33" fill="currentColor"/>
+        <path d="M45 70h10l-5 7z" fill="currentColor"/>
+        <path d="M50 77q-9 9 0 22" stroke="#1D2A4D" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <ellipse cx="39" cy="25" rx="6" ry="11" fill="#fff" opacity=".4" transform="rotate(-18 39 25)"/>
+      </symbol>
+      <symbol id="t-block-a" viewBox="0 0 100 100">
+        <rect x="10" y="10" width="80" height="80" rx="16" fill="currentColor"/>
+        <rect x="20" y="20" width="60" height="60" rx="10" fill="#fff" opacity=".22"/>
+        <text x="50" y="67" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="46" fill="#fff">A</text>
+      </symbol>
+      <symbol id="t-block-b" viewBox="0 0 100 100">
+        <rect x="10" y="10" width="80" height="80" rx="16" fill="currentColor"/>
+        <rect x="20" y="20" width="60" height="60" rx="10" fill="#fff" opacity=".22"/>
+        <text x="50" y="67" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="46" fill="#fff">B</text>
+      </symbol>
+      <symbol id="t-block-c" viewBox="0 0 100 100">
+        <rect x="10" y="10" width="80" height="80" rx="16" fill="currentColor"/>
+        <rect x="20" y="20" width="60" height="60" rx="10" fill="#fff" opacity=".22"/>
+        <text x="50" y="67" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="46" fill="#fff">C</text>
+      </symbol>
+      <symbol id="t-kite" viewBox="0 0 100 100">
+        <path d="M50 4 82 40 50 78 18 40Z" fill="currentColor"/>
+        <path d="M50 4v74M18 40h64" stroke="#fff" stroke-width="3" opacity=".55"/>
+        <path d="M50 78q-8 5 0 9t0 9" stroke="#1D2A4D" stroke-width="2" fill="none"/>
+        <path d="M44 86l6 3 6-3-6-3z" fill="#FF6B5B"/>
+      </symbol>
+      <symbol id="t-top" viewBox="0 0 100 100">
+        <rect x="45" y="6" width="10" height="22" rx="4" fill="#1D2A4D"/>
+        <path d="M14 40q36-24 72 0L50 94Z" fill="currentColor"/>
+        <path d="M17 44q33 16 66 0" stroke="#fff" stroke-width="6" fill="none" opacity=".55"/>
+        <path d="M27 60q23 10 46 0" stroke="#fff" stroke-width="4" fill="none" opacity=".35"/>
+      </symbol>
+      <symbol id="t-star" viewBox="0 0 100 100">
+        <path d="M50 6l12.6 27.5 30 3.4-22.4 20.3 6.3 29.6L50 71.6 23.5 86.8l6.3-29.6L7.4 36.9l30-3.4z" fill="currentColor" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="t-duck" viewBox="0 0 100 100">
+        <ellipse cx="52" cy="66" rx="38" ry="24" fill="currentColor"/>
+        <circle cx="34" cy="38" r="20" fill="currentColor"/>
+        <path d="M8 40q8-8 16 0q-8 6-16 0z" fill="#FF8A3D"/>
+        <circle cx="31" cy="33" r="3.5" fill="#1D2A4D"/>
+        <path d="M54 60q14 14 28 0" stroke="#fff" stroke-width="4" fill="none" opacity=".5" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="t-heart" viewBox="0 0 100 100">
+        <path d="M50 88S10 62 10 34a20 20 0 0 1 40-6 20 20 0 0 1 40 6c0 28-40 54-40 54z" fill="currentColor"/>
+      </symbol>
+      <symbol id="logo-mark" viewBox="0 0 100 100">
+        <rect x="6" y="46" width="42" height="42" rx="10" fill="#FF6B5B"/>
+        <rect x="52" y="46" width="42" height="42" rx="10" fill="#5BB8F5"/>
+        <rect x="29" y="4" width="42" height="42" rx="10" fill="#FFC83D"/>
+        <path d="M41 25a9 9 0 0 1 18 0" stroke="#1D2A4D" stroke-width="4" fill="none" stroke-linecap="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ===== Loader ===== -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader-blocks">
+      <span style="--c:var(--coral)"></span><span style="--c:var(--sun)"></span><span style="--c:var(--sky)"></span><span style="--c:var(--mint)"></span>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main">Vai al contenuto</a>
+
+  <!-- ===== Floating header ===== -->
+  <header class="site-header">
+    <div class="header-pill">
+      <a href="#top" class="brand" aria-label="La Banca del Giocattolo, torna all'inizio">
+        <img class="brand-logo" src="assets/img/logo-bdg.png" alt="La Banca del Giocattolo — chi versa gioia… preleva amore" width="512" height="232" />
+      </a>
+      <nav class="main-nav" aria-label="Navigazione principale">
+        <ul>
+          <li><a href="#chi-siamo">Chi siamo</a></li>
+          <li><a href="#viaggio">Come funziona</a></li>
+          <li><a href="#storia">La storia</a></li>
+          <li><a href="#aiutaci">Aiutaci</a></li>
+          <li><a href="#contatti">Contatti</a></li>
+        </ul>
+      </nav>
+      <a href="#aiutaci" class="btn btn-coral btn-sm header-cta">Dona un giocattolo</a>
+      <button class="burger" aria-label="Apri il menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <ul>
+      <li><a href="#chi-siamo">Chi siamo</a></li>
+      <li><a href="#viaggio">Come funziona</a></li>
+      <li><a href="#storia">La storia</a></li>
+      <li><a href="#aiutaci">Aiutaci</a></li>
+      <li><a href="#contatti">Contatti</a></li>
+    </ul>
+    <a href="#aiutaci" class="btn btn-coral">Dona un giocattolo</a>
+  </div>
+
+  <main id="main">
+
+    <!-- ===== HERO con video ===== -->
+    <section class="hero" id="top">
+      <div class="hero-media">
+        <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg">
+          <source src="assets/video/hero.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-toys" aria-hidden="true">
+        <svg class="toy float" data-depth="0.6" style="--x:3%;--y:13%;--s:76px;color:var(--sun)"><use href="#t-balloon"/></svg>
+        <svg class="toy float" data-depth="1.2" style="--x:84%;--y:18%;--s:70px;color:var(--sky)"><use href="#t-kite"/></svg>
+        <svg class="toy float" data-depth="0.9" style="--x:88%;--y:66%;--s:64px;color:var(--coral)"><use href="#t-block-a"/></svg>
+        <svg class="toy float" data-depth="1.5" style="--x:5%;--y:74%;--s:56px;color:var(--mint)"><use href="#t-star"/></svg>
+      </div>
+
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow"><span class="dot"></span> Biella · dal 2005</p>
+        <h1 class="hero-title">Chi versa gioia… <em>preleva amore</em></h1>
+        <p class="hero-lead">La Banca del Giocattolo raccoglie i giocattoli che i bambini del Biellese donano e li porta a chi ne ha più bisogno: scuole, ospedali, case famiglia, zone colpite da terremoti e guerre, in Italia e nel mondo.</p>
+        <div class="hero-ctas">
+          <a href="#aiutaci" class="btn btn-sun">Dona dal 1° all'8 dicembre</a>
+          <a href="#aiutaci" class="btn btn-ghost">Diventa volontario</a>
+        </div>
+      </div>
+
+      <div class="scroll-hint" aria-hidden="true">
+        <span class="scroll-mouse"><span></span></span>
+        <span>Scorri</span>
+      </div>
+
+      <svg class="wave wave-bottom" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 64c120-34 240-50 360-28s240 74 360 62 240-74 360-74 240 46 360 52v54H0z" fill="var(--cream)"/>
+      </svg>
+    </section>
+
+    <!-- ===== Manifesto ===== -->
+    <section class="manifesto section">
+      <div class="container">
+        <p class="eyebrow">Il nostro manifesto</p>
+        <p class="manifesto-text">
+          Crediamo che <span class="hl hl-coral">giocare</span> sia un diritto di ogni bambino. Per questo, dal 2005, trasformiamo i giocattoli che i bambini donano in <span class="hl hl-sky">sorrisi</span>, <span class="hl hl-mint">amicizie</span> e momenti di <span class="hl hl-sun">meraviglia</span> per altri bambini.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Marquee ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Chi versa gioia</span><svg><use href="#t-star"/></svg><span>preleva amore</span><svg><use href="#t-heart"/></svg><span>Dona</span><svg><use href="#t-star"/></svg><span>Gioca</span><svg><use href="#t-heart"/></svg>
+        <span>Chi versa gioia</span><svg><use href="#t-star"/></svg><span>preleva amore</span><svg><use href="#t-heart"/></svg><span>Dona</span><svg><use href="#t-star"/></svg><span>Gioca</span><svg><use href="#t-heart"/></svg>
+      </div>
+    </div>
+
+    <!-- ===== Chi siamo (parallax) ===== -->
+    <section class="about section" id="chi-siamo">
+      <div class="parallax-layers" aria-hidden="true">
+        <svg class="toy layer" data-speed="-0.35" style="--x:4%;--y:8%;--s:120px;color:var(--sky)"><use href="#t-teddy"/></svg>
+        <svg class="toy layer" data-speed="0.25" style="--x:46%;--y:4%;--s:56px;color:var(--sun)"><use href="#t-star"/></svg>
+        <svg class="toy layer" data-speed="-0.6" style="--x:90%;--y:12%;--s:84px;color:var(--coral)"><use href="#t-balloon"/></svg>
+        <svg class="toy layer" data-speed="0.5" style="--x:2%;--y:78%;--s:70px;color:var(--mint)"><use href="#t-block-b"/></svg>
+        <svg class="toy layer" data-speed="-0.2" style="--x:52%;--y:90%;--s:64px;color:var(--lilac)"><use href="#t-top"/></svg>
+        <svg class="toy layer" data-speed="0.4" style="--x:93%;--y:80%;--s:78px;color:var(--sun)"><use href="#t-duck"/></svg>
+      </div>
+
+      <div class="container about-grid">
+        <div class="about-media">
+          <img src="assets/img/bdg/2018-volontari.jpg" alt="I volontari della Banca del Giocattolo con le magliette azzurre e lo striscione dell'associazione" loading="lazy" />
+          <div class="about-badge">
+            <svg aria-hidden="true"><use href="#t-heart"/></svg>
+            <span>Sportelli: volontariato.<br/>Azioni: amore.</span>
+          </div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">Chi siamo</p>
+          <h2 class="section-title reveal-title">Una banca dove la moneta è il <em>gioco</em></h2>
+          <p class="reveal-up">La Banca del Giocattolo nasce a Biella nel 2005, con il primo sportello aperto al Museo del Territorio. Un anno dopo gli sportelli erano già cinque; oggi la raccolta passa da decine di sportelli bancari e comuni del Biellese.</p>
+          <p class="reveal-up">Ogni dicembre i bambini portano allo sportello un giocattolo che non usano più. I volontari lo controllano, lo smistano e lo consegnano a scuole, servizi sociali, ospedali, case famiglia e associazioni: nel Biellese e ovunque ci sia bisogno, dall'Abruzzo alla Moldavia, fino al Libano.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Estratto conto ===== -->
+    <section class="ledger section" aria-labelledby="ledger-title">
+      <div class="container ledger-grid">
+        <div class="ledger-copy">
+          <p class="eyebrow">Come funziona la nostra banca</p>
+          <h2 class="section-title reveal-title" id="ledger-title">Il nostro <em>estratto conto</em></h2>
+          <p class="reveal-up">Come ogni banca abbiamo interessi, assegni e sportelli. Solo che da noi si deposita un giocattolo e si ritira un sorriso.</p>
+        </div>
+        <div class="ledger-card">
+          <div class="ledger-head">
+            <img src="assets/img/logo-bdg.png" alt="" width="512" height="232" />
+            <div>
+              <strong>Estratto conto</strong>
+              <span>Intestatario: tutti i bambini</span>
+            </div>
+          </div>
+          <dl class="ledger-rows">
+            <div class="ledger-row"><dt>Interesse</dt><dd>la gioia dei bambini</dd></div>
+            <div class="ledger-row"><dt>Assegni</dt><dd>ai bambini che donano i giocattoli</dd></div>
+            <div class="ledger-row"><dt>Liquidità</dt><dd>gioia</dd></div>
+            <div class="ledger-row"><dt>Sportelli</dt><dd>volontariato</dd></div>
+            <div class="ledger-row"><dt>Azioni</dt><dd>amore</dd></div>
+          </dl>
+          <div class="ledger-foot">
+            <span>Periodo di raccolta</span>
+            <strong>1 – 8 dicembre</strong>
+          </div>
+          <div class="ledger-stamp" aria-hidden="true">Chi versa gioia<br/>preleva amore</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Scroll storytelling ===== -->
+    <section class="story" id="viaggio" aria-labelledby="story-title">
+      <div class="story-inner">
+        <svg class="story-path-svg" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+          <path id="story-path-bg" d="M0 830C200 770 320 880 520 830S860 760 1000 820 1280 880 1440 800" fill="none" stroke="currentColor" stroke-width="4" stroke-dasharray="2 14" stroke-linecap="round" opacity=".3" vector-effect="non-scaling-stroke"/>
+          <path id="story-path" d="M0 830C200 770 320 880 520 830S860 760 1000 820 1280 880 1440 800" fill="none" stroke="var(--coral)" stroke-width="6" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+        </svg>
+        <div class="story-bear" aria-hidden="true"><svg><use href="#t-teddy"/></svg></div>
+
+        <div class="story-head">
+          <p class="eyebrow">Il viaggio di un giocattolo</p>
+          <h2 class="section-title" id="story-title">Dalla tua cameretta<br/>a un nuovo sorriso</h2>
+        </div>
+
+        <div class="story-stage">
+          <div class="story-chapters">
+            <article class="chapter">
+              <span class="chapter-num">01</span>
+              <h3>Allo sportello</h3>
+              <p>Dal 1° all'8 dicembre i bambini portano un giocattolo in buono stato a uno degli sportelli di raccolta. In cambio ricevono l'<strong>assegno della gioia</strong>: perché chi versa gioia, preleva amore.</p>
+            </article>
+            <article class="chapter">
+              <span class="chapter-num">02</span>
+              <h3>I volontari</h3>
+              <p>I volontari ritirano i giocattoli da sportelli e comuni, li controllano uno a uno e li dividono per età e tipologia.</p>
+            </article>
+            <article class="chapter">
+              <span class="chapter-num">03</span>
+              <h3>La Banca</h3>
+              <p>I giocattoli vengono custoditi nelle nostre sedi di Biella Vaglio e Vallemosso, pronti a ripartire verso chi li aspetta.</p>
+            </article>
+            <article class="chapter">
+              <span class="chapter-num">04</span>
+              <h3>La consegna</h3>
+              <p>Scuole e asili, servizi sociali, Croce Rossa, ospedali, case famiglia, enti per la disabilità: il giocattolo arriva a un nuovo bambino. E la gioia ricomincia.</p>
+            </article>
+          </div>
+
+          <div class="story-frame">
+            <img class="story-img" src="assets/img/bdg/2007-assegno-gioia.jpg" alt="La firma di un assegno della gioia" />
+            <img class="story-img" src="assets/img/bdg/2017-furgone.jpg" alt="Volontarie davanti a un furgone carico di scatoloni di giocattoli" />
+            <img class="story-img" src="assets/img/bdg/2023-magazzino.jpg" alt="Bancali di scatoloni di giocattoli pronti per la consegna" />
+            <img class="story-img" src="assets/img/bdg/2011-consegna.jpg" alt="Un volontario consegna un giocattolo a un bambino sorridente" />
+          </div>
+        </div>
+
+        <div class="story-progress" aria-hidden="true">
+          <span class="active"></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Numeri ===== -->
+    <section class="stats section" aria-label="I nostri numeri">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat" style="--c:var(--coral)">
+            <svg aria-hidden="true"><use href="#t-teddy"/></svg>
+            <strong class="stat-num" data-count="120000" data-suffix="+">0</strong>
+            <span>giocattoli raccolti dal 2006</span>
+          </div>
+          <div class="stat" style="--c:var(--sky)">
+            <svg aria-hidden="true"><use href="#t-block-a"/></svg>
+            <strong class="stat-num" data-count="50" data-suffix="+">0</strong>
+            <span>sportelli di raccolta</span>
+          </div>
+          <div class="stat" style="--c:var(--mint)">
+            <svg aria-hidden="true"><use href="#t-heart"/></svg>
+            <strong class="stat-num" data-count="5771">0</strong>
+            <span>giocattoli consegnati nel Biellese nel 2023</span>
+          </div>
+          <div class="stat" style="--c:var(--sun)">
+            <svg aria-hidden="true"><use href="#t-star"/></svg>
+            <strong class="stat-num" data-since="2005">0</strong>
+            <span>anni di attività</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Dove arrivano ===== -->
+    <section class="places section" aria-labelledby="places-title">
+      <div class="container">
+        <p class="eyebrow">Da Biella al mondo</p>
+        <h2 class="section-title reveal-title" id="places-title">Dove sono arrivati i <em>nostri giocattoli</em></h2>
+        <ul class="places-list">
+          <li style="--c:var(--coral)">Biellese</li>
+          <li style="--c:var(--sky)">L'Aquila e Abruzzo</li>
+          <li style="--c:var(--sun)">Norcia</li>
+          <li style="--c:var(--mint)">Finale Emilia</li>
+          <li style="--c:var(--lilac)">San Felice sul Panaro</li>
+          <li style="--c:var(--coral)">Novi di Modena</li>
+          <li style="--c:var(--sky)">Brugnato, Liguria</li>
+          <li style="--c:var(--sun)">Olbia, Solarussa e Terralba</li>
+          <li style="--c:var(--mint)">Casa Ugi, Torino</li>
+          <li style="--c:var(--lilac)">Caselle Torinese</li>
+          <li style="--c:var(--coral)">Moldavia</li>
+          <li style="--c:var(--sky)">Santo Domingo e Haiti</li>
+          <li style="--c:var(--sun)">Missioni in Africa</li>
+          <li style="--c:var(--mint)">Libano</li>
+          <li style="--c:var(--lilac)">Special Olympics</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== La storia (scroll orizzontale) ===== -->
+    <section class="projects" id="storia">
+      <div class="projects-pin">
+        <div class="projects-head container">
+          <p class="eyebrow">La nostra storia</p>
+          <h2 class="section-title">Un anno dopo l'altro, <em>dal 2005</em></h2>
+        </div>
+        <div class="proj-track">
+          <article class="proj-card" style="--c:var(--coral)">
+            <div class="proj-img"><img src="assets/img/bdg/2005-primo-sportello.jpg" alt="Le prime persone della Banca del Giocattolo davanti al Museo del Territorio" /></div>
+            <div class="proj-body">
+              <span class="proj-tag">2005 – 2006</span>
+              <h3>Il primo sportello</h3>
+              <p>Nel 2005 apre il primo sportello al Museo del Territorio. Nel 2006 sono già 5: 3.500 giocattoli raccolti, 2.500 consegnati nel Biellese e 500 alle missioni africane delle suore Rosminiane.</p>
+            </div>
+          </article>
+          <article class="proj-card" style="--c:var(--sun)">
+            <div class="proj-img"><img src="assets/img/bdg/2007-assegno-gioia.jpg" alt="La firma di un assegno della gioia" /></div>
+            <div class="proj-body">
+              <span class="proj-tag">2007</span>
+              <h3>Nasce l'assegno della gioia</h3>
+              <p>8 sportelli, 7.500 giocattoli raccolti e 5.000 consegnati.</p>
+            </div>
+          </article>
+          <article class="proj-card" style="--c:var(--sky)">
+            <div class="proj-img"><img src="assets/img/bdg/2008-scuola.jpg" alt="Bambini di una scuola con i cappelli di Babbo Natale e tanti giocattoli" /></div>
+            <div class="proj-body">
+              <span class="proj-tag">2008</span>
+              <h3>12 sportelli</h3>
+              <p>5.000 giocattoli raccolti e 1.500 consegnati.</p>
+            </div>
+          </article>
+          <article class="proj-card" style="--c:var(--mint)">
+            <div class="proj-img"><img src="assets/img/bdg/2009-abruzzo.jpg" alt="Volontari e Protezione Civile davanti al furgone in partenza" /></div>
+            <div class="proj-body">
+              <span class="proj-tag">2009</span>
+              <h3>Accanto all'Abruzzo</h3>
+              <p>26 sportelli e 16.000 giocattoli raccolti: 4.300 nel Biellese, 500 a Barisciano e 300 a Castelvecchio Subequo dopo il terremoto.</p>
+            </div>
+          </article>
+          <article class="proj-card" style="--c:var(--lilac)">
+            <div class="proj-img"><img src="assets/img/bdg/2010-santo-domingo.jpg" alt="Bambini di Santo Domingo con i giocattoli ricevuti" loading="lazy" /></div>
+            <div class="proj-body">
+              <span class="proj-tag">2010</span>
+              <h3>Fino ai Caraibi</h3>
+              <p>42 sportelli e 7.900 giocattoli raccolti. 3.000 consegnati nel Biellese e 5.000 a Santo Domingo e Haiti.</p>
+            </div>
+          </article>
+          <article class="proj-card" style="--c:var(--coral)">
+            <div class="proj-img"><img src="assets/img/bdg/2011-consegna.jpg" alt="Un volontario consegna un giocattolo a un bambino" loading="lazy" /></div>
+            <div class="proj-body">
+              <span class="proj-tag">2011</span>
+              <h3>46 sportelli</h3>
+              <p>5.799 giocattoli raccolti: 2.646 consegnati nel Biellese e 600 a Brugnato, in Liguria.</p>
+            </div>
+          </article>
+          <article class="proj-card" style="--c:var(--sun)">
+            <div class="proj-img"><img src="assets/img/bdg/2012-emilia.jpg" alt="Le tende blu dei campi allestiti in Emilia dopo il terremoto" loading="lazy" /></div>
+            <div class="proj-body">
+              <span class="proj-tag">2012</span>
+              <h3>Vicini all'Emilia</h3>
+              <p>4.840 giocattoli nel Biellese, 234 a Finale Emilia, 500 a San Felice sul Panaro e 500 a Casa Ugi, a Torino.</p>
+            </div>
+          </article>
+          <article class="proj-card" style="--c:var(--sky)">
+            <div class="proj-img"><img src="assets/img/bdg/2013-moldavia.jpg" alt="Bambini su un carro trainato da un cavallo in Moldavia" loading="lazy" /></div>
+            <div class="proj-body">
+              <span class="proj-tag">2013</span>
+              <h3>Fino in Moldavia</h3>
+              <p>7.000 giocattoli raccolti, consegnati all'orfanotrofio di Cimislia, a Novi di Modena, alla ludoteca Giocolandia di Biella, a Caselle, a Poggio Picenze e ai comuni biellesi.</p>
+            </div>
+          </article>
+          <article class="proj-card" style="--c:var(--mint)">
+            <div class="proj-img"><img src="assets/img/bdg/2014-festa.jpg" alt="Volontari e ospiti sul palco durante la festa" loading="lazy" /></div>
+            <div class="proj-body">
+              <span class="proj-tag">2014</span>
+              <h3>Il record di raccolta</h3>
+              <p>13.219 giocattoli da 47 sportelli: 2.640 consegnati nel Biellese e oltre 1.100 alle scuole sarde di Olbia, Solarussa e Terralba.</p>
+            </div>
+          </article>
+          <article class="proj-card" style="--c:var(--lilac)">
+            <div class="proj-img"><img src="assets/img/bdg/2015-incontro.jpg" alt="Una volontaria presenta la Banca del Giocattolo durante un incontro" loading="lazy" /></div>
+            <div class="proj-body">
+              <span class="proj-tag">2015</span>
+              <h3>6.930 consegne</h3>
+              <p>Oratori, asili, scuole, case famiglia, case di riposo, assistenti sociali, Domus Laetiziae e ancora la Moldavia.</p>
+            </div>
+          </article>
+          <article class="proj-card" style="--c:var(--coral)">
+            <div class="proj-img"><img src="assets/img/bdg/2016-natale.jpg" alt="Volontari vestiti da Babbo Natale ed elfi al gazebo di Natale" loading="lazy" /></div>
+            <div class="proj-body">
+              <span class="proj-tag">2016</span>
+              <h3>Anche Special Olympics</h3>
+              <p>46 sportelli, 5.871 giocattoli raccolti e 5.836 consegnati.</p>
+            </div>
+          </article>
+          <article class="proj-card" style="--c:var(--sun)">
+            <div class="proj-img"><img src="assets/img/bdg/2017-scuola.jpg" alt="Bambini di una scuola con lo striscione della Banca del Giocattolo" loading="lazy" /></div>
+            <div class="proj-body">
+              <span class="proj-tag">2017</span>
+              <h3>Due nuove sedi</h3>
+              <p>9.430 giocattoli da 48 filiali Biverbanca e 47 comuni. 3.000 a Norcia e nell'Aquilano, 1.500 a Special Olympics, 5.500 nel Biellese. Aprono le sedi di Vallemosso e Biella Vaglio.</p>
+            </div>
+          </article>
+          <article class="proj-card" style="--c:var(--sky)">
+            <div class="proj-img"><img src="assets/img/bdg/2018-volontari.jpg" alt="I volontari sulle scale con lo striscione dell'associazione" loading="lazy" /></div>
+            <div class="proj-body">
+              <span class="proj-tag">2018</span>
+              <h3>6.124 consegne</h3>
+              <p>Oltre 50 sportelli. Giocattoli alle scuole di Poggio Picenze e Barisciano e agli ospedali di Sulmona e L'Aquila.</p>
+            </div>
+          </article>
+          <article class="proj-card" style="--c:var(--mint)">
+            <div class="proj-img"><img src="assets/img/bdg/2019-bambini.jpg" alt="Bambini seduti a scuola durante la festa con Babbo Natale" loading="lazy" /></div>
+            <div class="proj-body">
+              <span class="proj-tag">2019</span>
+              <h3>Il record di consegne</h3>
+              <p>8.590 giocattoli raccolti, 10.607 consegnati nel Biellese e 7.100 in Abruzzo. Con Inner Wheel, un progetto speciale per le famiglie di Vallemosso.</p>
+            </div>
+          </article>
+          <article class="proj-card proj-card--pause" style="--c:var(--lilac)">
+            <div class="proj-img proj-img--icon"><svg aria-hidden="true"><use href="#t-heart"/></svg></div>
+            <div class="proj-body">
+              <span class="proj-tag">2020</span>
+              <h3>Una pausa</h3>
+              <p>La raccolta si ferma per la pandemia di Covid-19. Ma la gioia resta in cassaforte.</p>
+            </div>
+          </article>
+          <article class="proj-card" style="--c:var(--coral)">
+            <div class="proj-img"><img src="assets/img/bdg/2021-ripartenza.jpg" alt="Volontari davanti al furgone carico di scatoloni" loading="lazy" /></div>
+            <div class="proj-body">
+              <span class="proj-tag">2021</span>
+              <h3>Si riparte</h3>
+              <p>6.841 giocattoli raccolti e 3.736 consegnati nel Biellese e nei comuni dell'Aquilano. Peluche in regalo ai bambini nei centri vaccinali dell'ASL.</p>
+            </div>
+          </article>
+          <article class="proj-card" style="--c:var(--sun)">
+            <div class="proj-img"><img src="assets/img/bdg/2022-festa-natale.jpg" alt="Festa di Natale in palestra con i bambini" loading="lazy" /></div>
+            <div class="proj-body">
+              <span class="proj-tag">2022</span>
+              <h3>Nuovi sportelli</h3>
+              <p>7.100 raccolti, 5.197 consegnati nel Biellese e 1.939 in Moldavia. La raccolta riparte dagli sportelli della Cassa di Risparmio di Asti. Festa di Natale con i bambini ucraini alla scuola F.lli Lamarmora.</p>
+            </div>
+          </article>
+          <article class="proj-card" style="--c:var(--sky)">
+            <div class="proj-img"><img src="assets/img/bdg/2023-magazzino.jpg" alt="Bancali di scatoloni di giocattoli pronti a partire" loading="lazy" /></div>
+            <div class="proj-body">
+              <span class="proj-tag">2023</span>
+              <h3>Ovunque serva</h3>
+              <p>6.216 raccolti e 5.771 consegnati: scuole, servizi sociali, Croce Rossa, carcere, ospedale, case famiglia e scuole dell'Aquila.</p>
+            </div>
+          </article>
+          <article class="proj-card" style="--c:var(--mint)">
+            <div class="proj-img"><img src="assets/img/bdg/2024-libano.jpg" alt="Volontari e militari della Brigata Sassari davanti al mezzo in partenza per il Libano" loading="lazy" /></div>
+            <div class="proj-body">
+              <span class="proj-tag">2024</span>
+              <h3>Missione speciale</h3>
+              <p>1.564 giocattoli ai bambini del Libano, colpito dalla guerra in Medio Oriente, grazie alla Brigata Sassari.</p>
+            </div>
+          </article>
+        </div>
+        <div class="proj-progress container" aria-hidden="true"><span></span></div>
+      </div>
+    </section>
+
+    <!-- ===== Come aiutare ===== -->
+    <section class="help section" id="aiutaci">
+      <div class="container">
+        <div class="help-head">
+          <p class="eyebrow">Come aiutarci</p>
+          <h2 class="section-title reveal-title">Anche tu puoi <em>versare gioia</em></h2>
+        </div>
+        <div class="help-grid">
+          <article class="help-card" style="--c:var(--coral)">
+            <div class="help-icon"><svg aria-hidden="true"><use href="#t-teddy"/></svg></div>
+            <h3>Dona un giocattolo</h3>
+            <p>Dal 1° all'8 dicembre porta un giocattolo pulito, completo e in buono stato a uno sportello di raccolta. I bambini che donano ricevono l'assegno della gioia.</p>
+            <a href="#contatti" class="link-arrow">Dove portarlo <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="help-card" style="--c:var(--sun)">
+            <div class="help-icon"><svg aria-hidden="true"><use href="#t-heart"/></svg></div>
+            <h3>Sostienici</h3>
+            <!-- TODO: inserire IBAN e codice fiscale per il 5x1000 reali -->
+            <p>Con una donazione o con il tuo 5×1000 ci aiuti a coprire magazzini, trasporti e consegne.</p>
+            <p class="help-code"><span>C.F. 5×1000</span> <strong>[da inserire]</strong></p>
+            <a href="#contatti" class="link-arrow">Scrivici <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="help-card" style="--c:var(--mint)">
+            <div class="help-icon"><svg aria-hidden="true"><use href="#t-star"/></svg></div>
+            <h3>Diventa volontario</h3>
+            <p>Da noi gli sportelli sono il volontariato: raccolta, smistamento, consegne e feste di Natale. C'è posto per tutti.</p>
+            <a href="#contatti" class="link-arrow">Unisciti a noi <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Galleria ===== -->
+    <section class="gallery section" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="gallery-head">
+          <p class="eyebrow">Momenti</p>
+          <h2 class="section-title reveal-title" id="gallery-title">Il gioco è una cosa <em>seria</em></h2>
+        </div>
+        <div class="gallery-grid">
+          <figure class="g-item g-tall"><img src="assets/img/bdg/2019-babbo-natale.jpg" alt="Babbo Natale e le volontarie a scuola" loading="lazy" /></figure>
+          <figure class="g-item"><img src="assets/img/bdg/2012-casa-ugi.jpg" alt="Volontari e ospiti con un grande orsetto" loading="lazy" /></figure>
+          <figure class="g-item"><img src="assets/img/bdg/2012-banco-giocattoli.jpg" alt="Un banco pieno di giocattoli raccolti" loading="lazy" /></figure>
+          <figure class="g-item g-wide"><img src="assets/img/bdg/2010-volontari.jpg" alt="Un grande gruppo di volontari davanti al container in partenza" loading="lazy" /></figure>
+          <figure class="g-item g-tall"><img src="assets/img/bdg/2019-abruzzo.jpg" alt="Volontari con lo striscione in Abruzzo" loading="lazy" /></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contatti ===== -->
+    <!-- TODO: completare indirizzi delle sedi, telefono, email e social -->
+    <section class="contact section" id="contatti">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">Contatti</p>
+          <h2 class="section-title reveal-title">Vieni a <em>trovarci</em></h2>
+          <p class="reveal-up">Hai giocattoli da donare, un'idea da proporre o vuoi entrare nella squadra? Scrivici o passa negli sportelli di raccolta durante la settimana della raccolta.</p>
+          <a href="http://www.bancadelgiocattolo.org/" class="btn btn-coral reveal-up">bancadelgiocattolo.org</a>
+        </div>
+        <div class="contact-card reveal-up">
+          <dl>
+            <div><dt>Raccolta giocattoli</dt><dd>Dal 1° all'8 dicembre, negli sportelli aderenti del Biellese</dd></div>
+            <div><dt>Sedi</dt><dd>Biella Vaglio · Vallemosso (Valdilana)<br/><small>[indirizzi da inserire]</small></dd></div>
+            <div><dt>Telefono</dt><dd>[Telefono da inserire]</dd></div>
+            <div><dt>Email</dt><dd>[Email da inserire]</dd></div>
+          </dl>
+          <div class="socials">
+            <a href="#" aria-label="Facebook">Facebook</a>
+            <a href="#" aria-label="Instagram">Instagram</a>
+          </div>
+          <svg class="contact-toy" aria-hidden="true" style="color:var(--sky)"><use href="#t-kite"/></svg>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-big" aria-label="Chi versa gioia… preleva amore.">Chi versa gioia… preleva amore.</p>
+      <div class="footer-row">
+        <a href="#top" class="brand brand-footer" aria-label="Torna all'inizio">
+          <img class="brand-logo" src="assets/img/logo-bdg.png" alt="La Banca del Giocattolo" width="512" height="232" loading="lazy" />
+        </a>
+        <p class="footer-note">© <span id="year"></span> La Banca del Giocattolo · Biella<br/>Foto: archivio della Banca del Giocattolo · Video di apertura: <a href="https://mixkit.co/" rel="noopener">Mixkit</a></p>
+        <a href="#top" class="to-top">Torna su ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/MotionPathPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/DrawSVGPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
